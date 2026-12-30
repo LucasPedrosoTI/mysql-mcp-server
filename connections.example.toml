@@ -1,0 +1,42 @@
+# Sample mysql-mcp connections file. Copy to ./connections.toml and edit.
+#
+# Each entry under [connections.<name>] is a connection. You can define
+# the fields directly OR provide a single `url`. Field-level keys override
+# anything parsed from the URL.
+#
+# Passwords:
+#   - password = "..."           inline (fine for ephemeral local DBs)
+#   - password_env = "VAR_NAME"  resolved at query time from the env
+#   - or embed in the URL: mysql://user:pwd@host/db
+
+# Field form, password inline. Suits docker / local MySQLs.
+[connections.db_local]
+host = "localhost"
+port = 3306
+database = "db"
+user = "root"
+password = "root"
+group = "LOCAL"
+
+# URL form, password from an env var.
+[connections.db_qa]
+url = "mysql://my_user@localhost:3306/db"
+password_env = "MYSQL_MCP_PWD__DB_QA"
+group = "QA"
+read_only = true
+
+# Mixed: URL provides defaults, individual fields override the database.
+[connections.db_prod]
+url = "mariadb://db-prod.example.com:3309/db_template"
+user = "my_user"
+database = "db"
+password_env = "MYSQL_MCP_PWD__DB_PROD"
+group = "PROD"
+read_only = true
+
+[connections.db_prod.ssh_tunnel]
+host = "bastion.example.com"
+user = "my_user"
+# remote_host / remote_port default to the connection host/port above.
+# identity_file = "~/.ssh/bastion"
+# identity_file_env = "MYSQL_MCP_SSH_KEY__BASTION"

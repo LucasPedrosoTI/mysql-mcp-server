@@ -1,0 +1,10 @@
+<application>
+  <component name="dataSourceStorageLocal">
+    <data-source name="appdb_qa" uuid="237a4161-7d58-45eb-bd93-c88ccffe244c">
+      <user-name>dbuser</user-name>
+    </data-source>
+    <data-source name="appdb_local" uuid="485db5b1-0956-4991-9025-342b04458f74">
+      <user-name>localuser</user-name>
+    </data-source>
+  </component>
+</application>

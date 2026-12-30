@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.python-version
+
+# uv / build artifacts
+# Keep uv.lock committed; it's intentional.
+dist/
+build/
+
+# Tests / tooling
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Local secrets (just in case)
+.env
+.env.*
+!.env.example
+
+# User connection config — contains credentials.
+connections.toml

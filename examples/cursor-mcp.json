@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "mysql": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/Users/<USERNAME>/src/mysql-mcp-server",
+        "run",
+        "mysql-mcp"
+      ],
+      "env": {
+        "MYSQL_MCP_ROW_LIMIT": "200",
+        "MYSQL_MCP_STMT_TIMEOUT_MS": "10000"
+      }
+    }
+  }
+}

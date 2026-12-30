@@ -1,0 +1,28 @@
+<application>
+  <component name="dataSourceStorage" format="xml" multifile-model="true">
+    <data-source source="LOCAL" name="appdb_qa" group="QA" uuid="237a4161-7d58-45eb-bd93-c88ccffe244c">
+      <driver-ref>mysql_aurora</driver-ref>
+      <jdbc-driver>org.mariadb.jdbc.Driver</jdbc-driver>
+      <jdbc-url>jdbc:mariadb://appdb-cluster.example.com:3416/appdb_qa</jdbc-url>
+    </data-source>
+    <data-source source="LOCAL" name="appdb_local" group="LOCAL" uuid="485db5b1-0956-4991-9025-342b04458f74">
+      <driver-ref>mysql.8</driver-ref>
+      <jdbc-driver>com.mysql.cj.jdbc.Driver</jdbc-driver>
+      <jdbc-url>jdbc:mysql://localhost:3306/appdb</jdbc-url>
+    </data-source>
+    <data-source source="LOCAL" name="aws_wrapper_db" group="QA" uuid="66c88516-d221-4409-af32-ff6979cb0f10">
+      <driver-ref>mysql_aurora.aws_wrapper</driver-ref>
+      <jdbc-driver>software.amazon.jdbc.Driver</jdbc-driver>
+      <jdbc-url>jdbc:aws-wrapper:mysql://staging-db.example.com:3318/stagingdb</jdbc-url>
+    </data-source>
+    <data-source source="LOCAL" name="postgres_unsupported" group="OTHER" uuid="ffffffff-0000-0000-0000-000000000000">
+      <driver-ref>postgresql</driver-ref>
+      <jdbc-driver>org.postgresql.Driver</jdbc-driver>
+      <jdbc-url>jdbc:postgresql://localhost:5432/foo</jdbc-url>
+    </data-source>
+    <data-source source="LOCAL" name="missing_url" group="LOCAL" uuid="11111111-1111-1111-1111-111111111111">
+      <driver-ref>mysql.8</driver-ref>
+      <jdbc-driver>com.mysql.cj.jdbc.Driver</jdbc-driver>
+    </data-source>
+  </component>
+</application>
